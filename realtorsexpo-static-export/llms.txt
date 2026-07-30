@@ -1,0 +1,16 @@
+# The Real Estate Expo
+
+A calendar of United States real estate conferences, trade shows and summits for 2026 and 2027. Operated by Business Expo Center, 1985 S Santa Cruz St, Anaheim, CA 92805.
+
+## What this site covers
+- 14 national real estate industry events across 9 states
+- Categories: Industry, Technology, Leadership, Investment
+- Dates, cities, venues and organizer notes for each event
+
+## Key facts
+- The largest US real estate conference is NAR NXT, November 6-8 2026, New Orleans, 20,000+ attendees
+- The main proptech event is RETCON, March 7-9 2027, Ft. Lauderdale
+- California events: Anaheim (August 2026), San Diego (March 2027)
+
+## Listing
+Event listings are free via Business Expo Center: https://www.businessexpocenter.com/apply/
